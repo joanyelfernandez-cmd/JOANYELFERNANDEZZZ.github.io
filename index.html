@@ -1,0 +1,3474 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forjadores de la Libertad | Historia Dominicana</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            /* Colores patrios dominicanos mejorados - Paleta Premium */
+            --azul-patriota: #002D62;
+            --azul-brillante: #0044cc;
+            --azul-oscuro: #001a3d;
+            --azul-claro: #f0f7ff;
+            --rojo-patriota: #CE1126;
+            --rojo-vibrante: #ff1a1a;
+            --rojo-claro: #fff5f5;
+            --blanco-patriota: #FFFFFF;
+            --blanco-humo: #F8F9FA;
+            --dorado-patriota: #D4AF37;
+            --dorado-suave: #fcf8e8;
+            --gris-texto: #2C3E50;
+            --gris-suave: #95A5A6;
+            --negro-suave: #1a1a1a;
+            --sombra-suave: 0 10px 30px rgba(0, 0, 0, 0.05);
+            --sombra-fuerte: 0 20px 50px rgba(0, 0, 0, 0.15);
+            --sombra-azul: 0 10px 30px rgba(0, 45, 98, 0.1);
+            --sombra-roja: 0 10px 30px rgba(206, 17, 38, 0.1);
+            --glass-bg: rgba(255, 255, 255, 0.95);
+            --glass-border: 1px solid rgba(255, 255, 255, 0.2);
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.7;
+            color: var(--gris-patriota);
+            background-color: var(--blanco-patriota);
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            color: var(--azul-patriota);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        /* Header Navigation Moderno */
+        .header-nav {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .header-nav.scrolled {
+            padding: 10px 0;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--azul-patriota);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+            letter-spacing: 1px;
+            position: relative;
+            padding: 8px 0;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--azul-brillante));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.4rem;
+            box-shadow: 0 4px 15px rgba(0, 45, 98, 0.3);
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .logo-icon::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transform: rotate(45deg);
+            transition: var(--transition);
+        }
+
+        .logo:hover .logo-icon {
+            transform: rotate(-5deg) scale(1.05);
+            box-shadow: 0 6px 20px rgba(0, 45, 98, 0.4);
+        }
+
+        .logo:hover .logo-icon::before {
+            right: 150%;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+
+        .logo-main {
+            font-size: 1.4em;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--azul-patriota) 0%, var(--rojo-patriota) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+        }
+
+        .logo-sub {
+            font-size: 0.65em;
+            color: var(--gris-texto);
+            letter-spacing: 3px;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 40px;
+        }
+
+        .nav-link {
+            color: var(--gris-texto);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            padding: 5px 0;
+            position: relative;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-link:hover {
+            color: var(--rojo-patriota);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, var(--azul-patriota), var(--rojo-patriota));
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section Moderno */
+        .hero {
+            position: relative;
+            height: 100vh;
+            min-height: 800px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            color: var(--blanco-patriota);
+            margin-top: 0;
+            /* Remove margin since header is sticky/transparent */
+            background-color: var(--azul-patriota);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 45, 98, 0.85) 0%, rgba(206, 17, 38, 0.75) 100%);
+            z-index: 1;
+            mix-blend-mode: multiply;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+            transform: scale(1.1);
+            animation: breathe 20s infinite alternate;
+        }
+
+        @keyframes breathe {
+            from {
+                transform: scale(1.1);
+            }
+
+            to {
+                transform: scale(1.2);
+            }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 1000px;
+            padding: 0 30px;
+        }
+
+        .hero-title {
+            font-size: 5.5rem;
+            margin-bottom: 20px;
+            font-weight: 900;
+            line-height: 1;
+            letter-spacing: 8px;
+            text-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+            background: linear-gradient(135deg, #ffffff 0%, var(--dorado-patriota) 50%, #ffffff 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            position: relative;
+            display: inline-block;
+        }
+
+        .hero-title::before {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+            background: linear-gradient(135deg, var(--azul-brillante), var(--rojo-vibrante));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: blur(20px);
+            opacity: 0.7;
+        }
+
+        .hero-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 40px auto;
+            width: 300px;
+            opacity: 0.8;
+        }
+
+        .divider-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #fff, transparent);
+            flex-grow: 1;
+        }
+
+        .divider-icon {
+            color: var(--dorado-patriota);
+            margin: 0 20px;
+            font-size: 1.5rem;
+            animation: spin 10s linear infinite;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .hero-subtitle {
+            font-size: 1.5rem;
+            max-width: 800px;
+            margin: 0 auto 50px;
+            font-weight: 300;
+            line-height: 1.8;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .hero-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        .btn-primary {
+            background-color: var(--dorado-patriota);
+            color: var(--azul-patriota);
+            border: 2px solid var(--dorado-patriota);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #fff;
+            border-color: #fff;
+            color: var(--azul-patriota);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 255, 255, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--blanco-patriota);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(5px);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--blanco-patriota);
+            color: var(--azul-patriota);
+            border-color: var(--blanco-patriota);
+            transform: translateY(-5px);
+        }
+
+        /* Secciones Generales */
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+            color: var(--azul-patriota);
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--rojo-patriota);
+        }
+
+        .section-title p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 20px auto 0;
+            color: var(--gris-patriota);
+        }
+
+        /* Sección de Introducción */
+        .introduccion-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .introduccion-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(0, 45, 98, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .introduccion-section::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -5%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(206, 17, 38, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .introduccion-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .intro-header {
+            text-align: center;
+            margin-bottom: 50px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .intro-header h3 {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+            color: var(--azul-patriota);
+            position: relative;
+            display: inline-block;
+        }
+
+        .intro-header h3::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--azul-patriota), var(--rojo-patriota));
+            border-radius: 2px;
+        }
+
+        .intro-description {
+            font-size: 1.15rem;
+            line-height: 1.9;
+            color: var(--gris-texto);
+            margin-bottom: 15px;
+        }
+
+        .intro-stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid transparent;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            transition: left 0.5s;
+        }
+
+        .stat-box:hover::before {
+            left: 100%;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--rojo-patriota);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 0.95rem;
+            color: var(--gris-texto);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .periodos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 35px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .periodo-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border-radius: 20px;
+            padding: 35px 30px;
+            text-align: center;
+            border: 2px solid rgba(0, 45, 98, 0.1);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            height: 100%;
+            cursor: pointer;
+        }
+
+        .periodo-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, var(--azul-patriota), var(--rojo-patriota));
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+
+        .periodo-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(0, 45, 98, 0.03), rgba(206, 17, 38, 0.03));
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            z-index: 0;
+        }
+
+        .periodo-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .periodo-card:hover::after {
+            opacity: 1;
+        }
+
+        .periodo-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+            border-color: var(--rojo-patriota);
+        }
+
+        .periodo-icon {
+            font-size: 3.5rem;
+            color: var(--rojo-patriota);
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            transition: all 0.4s ease;
+        }
+
+        .periodo-card:hover .periodo-icon {
+            transform: scale(1.15) rotate(5deg);
+            color: var(--azul-patriota);
+        }
+
+        .periodo-card h4 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--azul-patriota);
+            position: relative;
+            z-index: 1;
+            font-weight: 700;
+        }
+
+        .periodo-year {
+            display: inline-block;
+            background: var(--dorado-patriota);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .periodo-card p {
+            font-size: 1rem;
+            color: var(--gris-texto);
+            line-height: 1.7;
+            position: relative;
+            z-index: 1;
+            margin-bottom: 15px;
+        }
+
+        .periodo-details {
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 45, 98, 0.1);
+            width: 100%;
+            position: relative;
+            z-index: 1;
+        }
+
+        .periodo-details ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        .periodo-details li {
+            font-size: 0.9rem;
+            color: var(--gris-texto);
+            margin-bottom: 8px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .periodo-details li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--rojo-patriota);
+            font-weight: bold;
+        }
+
+        /* Personajes Section - Mapa Mental */
+        .personajes-section {
+            background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 50%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 100px 0 120px;
+        }
+
+        .personajes-section::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(0, 45, 98, 0.03) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        /* Centro del mapa mental */
+        .mindmap-center {
+            position: relative;
+            width: 280px;
+            height: 280px;
+            margin: 80px auto 100px;
+            z-index: 10;
+        }
+
+        .mindmap-hub {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 60px rgba(0, 45, 98, 0.3);
+            position: relative;
+            animation: pulse-hub 3s ease-in-out infinite;
+        }
+
+        @keyframes pulse-hub {
+
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 20px 60px rgba(0, 45, 98, 0.3);
+            }
+
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 25px 70px rgba(206, 17, 38, 0.4);
+            }
+        }
+
+        .mindmap-hub-icon {
+            font-size: 4rem;
+            color: var(--dorado-patriota);
+            margin-bottom: 15px;
+            filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
+        }
+
+        .mindmap-hub-title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: white;
+            text-align: center;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .mindmap-hub-subtitle {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.9);
+            text-align: center;
+            margin-top: 8px;
+            font-weight: 500;
+        }
+
+        /* Grid de personajes en mapa mental */
+        .personajes-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 60px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 5;
+        }
+
+        /* Líneas conectoras */
+        .personaje-card {
+            background: linear-gradient(135deg, #ffffff 0%, #fafbfc 100%);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            border: 3px solid transparent;
+            opacity: 0;
+            transform: translateY(50px) scale(0.9);
+        }
+
+        .personaje-card.reveal.active {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .personaje-card::before {
+            content: '';
+            position: absolute;
+            top: -60px;
+            left: 50%;
+            width: 3px;
+            height: 60px;
+            background: linear-gradient(to bottom, var(--azul-patriota), var(--rojo-patriota));
+            transform: translateX(-50%) scaleY(0);
+            transform-origin: top;
+            transition: transform 0.8s ease 0.3s;
+        }
+
+        .personaje-card.reveal.active::before {
+            transform: translateX(-50%) scaleY(1);
+        }
+
+        .personaje-card::after {
+            content: '';
+            position: absolute;
+            top: -65px;
+            left: 50%;
+            width: 12px;
+            height: 12px;
+            background: var(--dorado-patriota);
+            border-radius: 50%;
+            transform: translateX(-50%) scale(0);
+            transition: transform 0.4s ease 1s;
+            box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.3);
+        }
+
+        .personaje-card.reveal.active::after {
+            transform: translateX(-50%) scale(1);
+        }
+
+        .personaje-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 25px 60px rgba(0, 45, 98, 0.2);
+            border-color: var(--rojo-patriota);
+        }
+
+        .personaje-img-container {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .personaje-img-container::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 80px;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.5), transparent);
+        }
+
+        .personaje-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .personaje-card:hover .personaje-img {
+            transform: scale(1.1);
+        }
+
+        .personaje-periodo {
+            position: absolute;
+            top: 15px;
+            right: 0;
+            background: linear-gradient(135deg, var(--rojo-patriota), var(--rojo-vibrante));
+            color: var(--blanco-patriota);
+            padding: 8px 16px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            border-radius: 20px 0 0 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 15px rgba(206, 17, 38, 0.4);
+            z-index: 2;
+        }
+
+        .personaje-content {
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .personaje-nombre {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+            font-weight: 800;
+        }
+
+        .personaje-bio {
+            color: var(--gris-texto);
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 4;
+            line-clamp: 4;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .personaje-aportes {
+            background: linear-gradient(135deg, rgba(0, 45, 98, 0.05), rgba(0, 45, 98, 0.08));
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 3px solid var(--azul-patriota);
+        }
+
+        .personaje-aportes h4 {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            color: var(--rojo-patriota);
+            font-weight: 700;
+        }
+
+        .personaje-aportes ul {
+            padding-left: 20px;
+        }
+
+        .personaje-aportes li {
+            margin-bottom: 6px;
+            font-size: 0.85rem;
+            line-height: 1.4;
+            color: var(--gris-texto);
+        }
+
+        .personaje-aportes li::marker {
+            color: var(--rojo-patriota);
+        }
+
+        .cita-container {
+            background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(212, 175, 55, 0.12));
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid var(--dorado-patriota);
+            position: relative;
+            margin-top: auto;
+        }
+
+        .cita-container i {
+            color: var(--dorado-patriota);
+            font-size: 1.1rem;
+            margin-right: 8px;
+        }
+
+        .cita-texto {
+            font-style: italic;
+            color: var(--gris-texto);
+            margin-bottom: 8px;
+            line-height: 1.6;
+            font-size: 0.85rem;
+            display: -webkit-box;
+            -webkit-line-clamp: 3;
+            line-clamp: 3;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .cita-autor {
+            text-align: right;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 1200px) {
+            .personajes-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .personajes-grid {
+                grid-template-columns: 1fr;
+                gap: 80px 20px;
+            }
+
+            .mindmap-center {
+                width: 220px;
+                height: 220px;
+            }
+        }
+
+
+        /* Trivia/Curiosidades Section */
+        .trivia-section {
+            background: linear-gradient(135deg, var(--azul-patriota) 0%, var(--rojo-patriota) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .trivia-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><text x="10" y="50" font-size="40" fill="rgba(255,255,255,0.03)">?</text></svg>');
+            opacity: 0.3;
+            animation: float 20s infinite linear;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+
+            100% {
+                transform: translateY(-100px);
+            }
+        }
+
+        .trivia-section .section-title h2,
+        .trivia-section .section-title p {
+            color: var(--blanco-patriota);
+        }
+
+        .trivia-section .section-title h2 {
+            font-size: 3rem;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .trivia-intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 1.2rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 1;
+        }
+
+        .trivia-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 40px;
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .trivia-card {
+            perspective: 1000px;
+            height: 400px;
+            cursor: pointer;
+        }
+
+        .trivia-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+        }
+
+        .trivia-card.flipped .trivia-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .trivia-card-front,
+        .trivia-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 20px;
+            padding: 40px 35px;
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .trivia-card-front {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border: 3px solid rgba(255, 255, 255, 0.5);
+        }
+
+        .trivia-card-back {
+            background: linear-gradient(135deg, var(--azul-patriota) 0%, var(--rojo-patriota) 100%);
+            transform: rotateY(180deg);
+            color: white;
+        }
+
+        .trivia-icon {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .trivia-card-back .trivia-icon {
+            color: var(--dorado-patriota);
+            -webkit-text-fill-color: var(--dorado-patriota);
+            filter: drop-shadow(0 4px 10px rgba(212, 175, 55, 0.5));
+        }
+
+        .trivia-question {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--azul-patriota);
+            text-align: center;
+            line-height: 1.4;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .trivia-hint {
+            font-size: 0.95rem;
+            color: var(--gris-texto);
+            text-align: center;
+            font-style: italic;
+            margin-top: auto;
+            padding-top: 20px;
+            border-top: 2px dashed rgba(0, 45, 98, 0.2);
+        }
+
+        .trivia-answer {
+            font-size: 1.15rem;
+            line-height: 1.8;
+            text-align: center;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .trivia-answer strong {
+            color: var(--dorado-patriota);
+            font-weight: 700;
+            display: block;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .flip-indicator {
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.3rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .trivia-card-back .flip-indicator {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .trivia-number {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 45px;
+            height: 45px;
+            background: var(--dorado-patriota);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.3rem;
+            color: white;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        /* Frases Destacadas Section - Carousel */
+        .frases-section {
+            background: linear-gradient(135deg, var(--azul-patriota) 0%, #001a3d 100%);
+            position: relative;
+            padding: 100px 0;
+        }
+
+        .frases-section .section-title h2,
+        .frases-section .section-title p {
+            color: var(--blanco-patriota);
+        }
+
+        .frases-window {
+            max-width: 1000px;
+            margin: 0 auto;
+            overflow: hidden;
+            position: relative;
+            padding: 20px;
+        }
+
+        .frases-slider {
+            display: flex;
+            transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+            width: 100%;
+        }
+
+        .frase-card {
+            flex: 0 0 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 60px 50px;
+            border-radius: 20px;
+            position: relative;
+            border-left: 10px solid var(--dorado-patriota);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 350px;
+            transform: scale(0.95);
+            transition: all 0.5s ease;
+            opacity: 0.5;
+        }
+
+        .frases-slider .frase-card.active {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        .frase-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 10px;
+            height: 100%;
+            background-color: var(--rojo-patriota);
+            border-radius: 10px 0 0 10px;
+        }
+
+        .frase-icon {
+            position: absolute;
+            top: 30px;
+            left: 40px;
+            font-size: 3rem;
+            color: var(--rojo-patriota);
+            opacity: 0.2;
+        }
+
+        .frase-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .frase-texto {
+            font-size: 1.8rem;
+            font-style: italic;
+            margin-bottom: 25px;
+            color: var(--azul-patriota);
+            line-height: 1.6;
+            padding-left: 30px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .frase-autor {
+            text-align: right;
+            font-weight: 700;
+            font-size: 1.4rem;
+            color: var(--rojo-patriota);
+            background: linear-gradient(135deg, var(--rojo-patriota), var(--azul-patriota));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 1px;
+        }
+
+        /* Controls */
+        .slider-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .slider-btn {
+            background: rgba(255, 255, 255, 0.1);
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+        }
+
+        .slider-btn:hover {
+            background: var(--dorado-patriota);
+            border-color: var(--dorado-patriota);
+            color: var(--azul-patriota);
+            transform: scale(1.1);
+        }
+
+        .slider-dots {
+            display: flex;
+            gap: 12px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dot.active {
+            background: var(--dorado-patriota);
+            width: 30px;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .frase-card {
+                padding: 40px 25px;
+                min-height: 300px;
+            }
+
+            .frase-texto {
+                font-size: 1.4rem;
+            }
+        }
+
+        /* Símbolos Section - Modernizada */
+        .simbolos-section {
+            background-color: var(--blanco-humo);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .simbolos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+            align-items: stretch;
+        }
+
+        .simbolo-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: all 0.4s ease;
+            position: relative;
+            border-top: 5px solid var(--azul-patriota);
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .simbolo-card:nth-child(2) {
+            border-top-color: var(--rojo-patriota);
+        }
+
+        .simbolo-card:nth-child(3) {
+            border-top-color: var(--azul-patriota);
+        }
+
+        .simbolo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .simbolo-header {
+            padding: 25px;
+            background: linear-gradient(to right, #f8f9fa, #ffffff);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .simbolo-title {
+            color: var(--azul-patriota);
+            font-size: 1.8rem;
+            margin-bottom: 5px;
+            font-weight: 800;
+        }
+
+        .simbolo-card:nth-child(2) .simbolo-title {
+            color: var(--rojo-patriota);
+        }
+
+        .simbolo-subtitle {
+            color: var(--gris-patriota);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .simbolo-body {
+            padding: 0;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .simbolo-img-container {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+            background-color: #f0f0f0;
+        }
+
+        .simbolo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .simbolo-card:hover .simbolo-img {
+            transform: scale(1.05);
+        }
+
+        .simbolo-descripcion {
+            padding: 30px;
+            flex-grow: 1;
+        }
+
+        .simbolo-descripcion h4 {
+            color: var(--azul-patriota);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .simbolo-descripcion h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: var(--rojo-patriota);
+        }
+
+        .simbolo-descripcion p {
+            color: var(--gris-texto);
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        .simbolo-descripcion ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .simbolo-descripcion li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            color: var(--gris-texto);
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .simbolo-descripcion li::before {
+            content: '•';
+            color: var(--rojo-patriota);
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+
+        .simbolo-card:nth-child(odd) .simbolo-descripcion li::before {
+            color: var(--azul-patriota);
+        }
+
+        /* Himno Section */
+        .himno-section {
+            position: relative;
+        }
+
+        .himno-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--blanco-patriota);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+            border: 3px solid var(--dorado-patriota);
+        }
+
+        .himno-header {
+            background-color: var(--rojo-patriota);
+            color: var(--blanco-patriota);
+            padding: 30px;
+            text-align: center;
+        }
+
+        .himno-title {
+            font-size: 2.2rem;
+            color: var(--blanco-patriota);
+            margin-bottom: 10px;
+        }
+
+        .himno-autores {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .himno-body {
+            padding: 30px;
+        }
+
+        .himno-historia {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .letra-container {
+            max-height: 400px;
+            overflow-y: auto;
+            padding: 20px;
+            background-color: rgba(0, 45, 98, 0.05);
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+        }
+
+        .letra-container h4 {
+            color: var(--rojo-patriota);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .estrofa {
+            margin-bottom: 25px;
+        }
+
+        .estrofa h5 {
+            color: var(--azul-patriota);
+            margin-bottom: 8px;
+            font-size: 1.1rem;
+        }
+
+        .estrofa p {
+            line-height: 1.8;
+        }
+
+        /* Timeline Horizontal Rediseñado */
+        .timeline-section {
+            background-color: var(--blanco-humo);
+            position: relative;
+            padding: 100px 0;
+            overflow: hidden;
+        }
+
+        .timeline-wrapper {
+            position: relative;
+            padding: 40px 0;
+            overflow-x: auto;
+            padding-bottom: 60px;
+            /* Espacio para scrollbar si aparece */
+            -webkit-overflow-scrolling: touch;
+        }
+
+        /* Ocultar scrollbar pero permitir scroll */
+        .timeline-wrapper::-webkit-scrollbar {
+            height: 8px;
+        }
+
+        .timeline-wrapper::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 4px;
+        }
+
+        .timeline-wrapper::-webkit-scrollbar-thumb {
+            background: var(--azul-patriota);
+            border-radius: 4px;
+        }
+
+        .timeline-container-flex {
+            display: flex;
+            justify-content: space-between;
+            min-width: 3200px;
+            /* Expanded for 9 items */
+            position: relative;
+            margin: 0 auto;
+            padding: 0 60px;
+        }
+
+        .timeline-main-line {
+            position: absolute;
+            top: 50%;
+            left: 20px;
+            right: 20px;
+            height: 6px;
+            background: linear-gradient(90deg,
+                    var(--azul-patriota) 20%,
+                    var(--blanco-patriota) 20% 40%,
+                    var(--rojo-patriota) 40% 60%,
+                    var(--azul-patriota) 60% 80%,
+                    var(--rojo-patriota) 80%);
+            transform: translateY(-50%);
+            z-index: 1;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 3px;
+        }
+
+        .timeline-item-new {
+            position: relative;
+            z-index: 2;
+            width: 300px;
+            height: 600px;
+            flex-shrink: 0;
+            margin: 0 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .timeline-marker {
+            width: 60px;
+            height: 60px;
+            background: var(--blanco-patriota);
+            border: 4px solid var(--azul-patriota);
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--rojo-patriota);
+            box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.8), 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            z-index: 10;
+        }
+
+        .timeline-item-new:nth-child(even) .timeline-marker {
+            border-color: var(--rojo-patriota);
+            color: var(--azul-patriota);
+        }
+
+        .timeline-item-new:hover .timeline-marker {
+            transform: translate(-50%, -50%) scale(1.3);
+            background: var(--dorado-patriota);
+            color: var(--azul-patriota);
+            border-color: var(--blanco-patriota);
+            box-shadow: 0 0 0 8px rgba(212, 175, 55, 0.3);
+        }
+
+        .timeline-card-content {
+            background: var(--blanco-patriota);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            position: absolute;
+            width: 100%;
+            left: 0;
+            transition: all 0.4s ease;
+            margin: 0 !important;
+            border-left: 1px solid rgba(0, 0, 0, 0.05);
+            border-right: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .timeline-card-content::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            border-width: 12px;
+            border-style: solid;
+        }
+
+        .timeline-item-new:hover .timeline-card-content {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            z-index: 20;
+        }
+
+        /* Items Arriba (Odd) */
+        .timeline-item-new:nth-child(odd) .timeline-card-content {
+            bottom: 55%;
+            margin-bottom: 0 !important;
+            border-top: 6px solid var(--azul-patriota);
+        }
+
+        .timeline-item-new:nth-child(odd) .timeline-card-content::after {
+            bottom: -24px;
+            border-color: var(--blanco-patriota) transparent transparent transparent;
+        }
+
+        /* Items Abajo (Even) */
+        .timeline-item-new:nth-child(even) {
+            margin-top: 0;
+        }
+
+        .timeline-item-new:nth-child(even) .timeline-card-content {
+            top: 55%;
+            margin-top: 0 !important;
+            border-top: none;
+            border-bottom: 6px solid var(--rojo-patriota);
+        }
+
+        .timeline-item-new:nth-child(even) .timeline-card-content::after {
+            top: -24px;
+            border-color: transparent transparent var(--blanco-patriota) transparent;
+        }
+
+        .timeline-year-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--azul-patriota), var(--azul-brillante));
+            color: white;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(0, 45, 98, 0.3);
+            letter-spacing: 0.5px;
+        }
+
+        .timeline-item-new:nth-child(even) .timeline-year-badge {
+            background: linear-gradient(135deg, var(--rojo-patriota), var(--rojo-vibrante));
+            box-shadow: 0 5px 15px rgba(206, 17, 38, 0.3);
+        }
+
+        .timeline-title-new {
+            font-size: 1.3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            color: var(--azul-patriota);
+        }
+
+        .timeline-insight {
+            position: absolute;
+            background: rgba(0, 45, 98, 0.95);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            width: 220px;
+            text-align: center;
+            top: 45%;
+            left: 50%;
+            transform: translate(-50%, -50%) scale(0.8);
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            z-index: 100;
+            pointer-events: none;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(5px);
+        }
+
+        .timeline-insight::after {
+            content: '';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            margin-left: -6px;
+            border-width: 6px;
+            border-style: solid;
+            border-color: rgba(0, 45, 98, 0.95) transparent transparent transparent;
+        }
+
+        .timeline-item-new:hover .timeline-insight {
+            opacity: 1;
+            visibility: visible;
+            transform: translate(-50%, -140%) scale(1);
+        }
+
+        /* Adjust tooltip position for even items to appear below */
+        .timeline-item-new:nth-child(even):hover .timeline-insight {
+            transform: translate(-50%, 60%) scale(1);
+        }
+
+        .timeline-item-new:nth-child(even) .timeline-insight::after {
+            bottom: 100%;
+            top: auto;
+            border-color: transparent transparent rgba(0, 45, 98, 0.95) transparent;
+        }
+
+        .timeline-desc-new {
+            font-size: 0.95rem;
+            color: var(--gris-suave);
+            line-height: 1.6;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 992px) {
+            .timeline-container-flex {
+                flex-direction: column;
+                min-width: unset;
+                padding-left: 60px;
+            }
+
+            .timeline-main-line {
+                width: 4px;
+                height: 100%;
+                left: 30px;
+                top: 0;
+                transform: none;
+                background: linear-gradient(180deg, var(--azul-patriota), var(--blanco-patriota), var(--rojo-patriota));
+            }
+
+            .timeline-item-new,
+            .timeline-item-new:nth-child(even),
+            .timeline-item-new:nth-child(odd) {
+                width: 100%;
+                margin: 0 0 40px 0;
+                transform: none;
+                /* Flexbox fix for mobile overlap */
+                display: flex;
+                flex-direction: row;
+                align-items: flex-start;
+            }
+
+            .timeline-marker {
+                /* Reset absolute positioning */
+                position: relative;
+                top: 0;
+                left: 0;
+                transform: none;
+                margin-right: 20px;
+                /* Space between number and text */
+                flex-shrink: 0;
+                /* Prevent shrinking */
+                margin-top: 5px;
+                /* Visual alignment with title */
+            }
+
+            .timeline-item-new:hover .timeline-marker {
+                transform: scale(1.1);
+                /* Simple scale, no translation needed */
+            }
+
+            .timeline-card-content,
+            .timeline-item-new:nth-child(even) .timeline-card-content {
+                position: relative;
+                /* Reset absolute */
+                top: auto;
+                bottom: auto;
+                left: auto;
+                margin: 0 !important;
+                /* Clear margins */
+                transform: none;
+                border-top: 5px solid var(--rojo-patriota);
+                border-bottom: none;
+                width: 100%;
+                /* Take remaining space */
+            }
+
+            .timeline-card-content::after,
+            .timeline-item-new:nth-child(even) .timeline-card-content::after {
+                display: none;
+                /* Remove arrows on mobile for cleaner look */
+            }
+        }
+
+        /* Galería de Imágenes Modernizada */
+        .galeria-section {
+            background-color: var(--blanco-humo);
+            position: relative;
+        }
+
+        .galeria-section .container {
+            max-width: 1400px;
+            /* Expand container for gallery only */
+        }
+
+        .galeria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 15px;
+            /* Reduced gap */
+            padding: 20px 0;
+            /* Reduced padding */
+        }
+
+        .galeria-item {
+            border-radius: 15px;
+            overflow: hidden;
+            height: 400px;
+            /* Increased height */
+            position: relative;
+            cursor: pointer;
+            border: none;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        /* Destacar el primer elemento */
+        .galeria-item:first-child {
+            grid-column: span 2;
+            height: 500px;
+            /* Increased featured height */
+        }
+
+        @media (max-width: 900px) {
+
+            /* Adjusted breakpoint */
+            .galeria-item:first-child {
+                grid-column: span 1;
+                height: 400px;
+            }
+        }
+
+        .galeria-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .galeria-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .galeria-item:hover .galeria-img {
+            transform: scale(1.15);
+        }
+
+        .galeria-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to top, rgba(0, 45, 98, 0.9), rgba(0, 45, 98, 0.4), transparent);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 30px;
+            opacity: 0;
+            transition: all 0.4s ease;
+            transform: translateY(20px);
+        }
+
+        .galeria-item:hover .galeria-overlay {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .galeria-text {
+            color: var(--blanco-patriota);
+            font-weight: 700;
+            font-size: 1.4rem;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 5px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .galeria-subtext {
+            color: var(--dorado-patriota);
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.4s ease 0.1s;
+        }
+
+        .galeria-item:hover .galeria-subtext {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .galeria-icon {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--blanco-patriota);
+            color: var(--azul-patriota);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            opacity: 0;
+            transform: scale(0);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.2s;
+        }
+
+        .galeria-item:hover .galeria-icon {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--azul-patriota);
+            color: var(--blanco-patriota);
+            padding: 60px 0 30px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background-color: var(--rojo-patriota);
+        }
+
+        .footer-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .footer-logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--blanco-patriota);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-divider {
+            width: 100px;
+            height: 2px;
+            background-color: var(--dorado-patriota);
+            margin: 20px auto;
+        }
+
+        .footer-text {
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-link {
+            color: var(--blanco-patriota);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        .footer-link:hover {
+            color: var(--dorado-patriota);
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .copyright {
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Responsive */
+        @media (max-width: 1100px) {
+            .timeline-items {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 40px;
+            }
+
+            .timeline-item-horizontal {
+                width: 30%;
+            }
+
+            .timeline-content {
+                position: relative;
+                top: auto;
+                left: auto;
+                transform: none;
+                margin-top: 40px;
+                opacity: 1;
+                visibility: visible;
+                width: 100%;
+            }
+
+            .timeline-item-horizontal:nth-child(even) .timeline-content {
+                top: auto;
+            }
+
+            .timeline-dot:hover+.timeline-content,
+            .timeline-content:hover {
+                transform: none;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 3.2rem;
+            }
+
+            .section-title h2 {
+                font-size: 2.4rem;
+            }
+
+            .introduccion-content {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .introduccion-text {
+                padding-right: 0;
+            }
+
+            .personajes-grid {
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 30px;
+            }
+
+            .periodos-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .timeline-item-horizontal {
+                width: 45%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                height: 80vh;
+                min-height: 600px;
+            }
+
+            .hero-title {
+                font-size: 2.8rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.3rem;
+            }
+
+            .section-padding {
+                padding: 60px 0;
+            }
+
+            .personajes-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .simbolos-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .periodos-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .nav-menu {
+                display: none;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: linear-gradient(135deg, var(--azul-patriota), var(--rojo-patriota));
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            }
+
+            .nav-menu.active {
+                display: flex;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+                background: none;
+                border: none;
+                color: var(--blanco-patriota);
+                font-size: 1.5rem;
+                cursor: pointer;
+            }
+
+            .personaje-img-container {
+                height: 280px;
+            }
+
+            .frase-texto {
+                font-size: 1.2rem;
+                padding-left: 40px;
+            }
+
+            .timeline-item-horizontal {
+                width: 100%;
+            }
+
+            .timeline-line {
+                display: none;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-title {
+                font-size: 2.4rem;
+            }
+
+            .hero-subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title h2 {
+                font-size: 2rem;
+            }
+
+            .personaje-nombre {
+                font-size: 1.6rem;
+            }
+
+            .simbolo-title,
+            .himno-title {
+                font-size: 1.8rem;
+            }
+
+            .simbolos-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .frase-texto {
+                font-size: 1.2rem;
+                padding-left: 30px;
+            }
+
+            .personaje-img-container {
+                height: 250px;
+            }
+        }
+
+        /* Animaciones */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes shine {
+            to {
+                transform: translateX(100%);
+            }
+        }
+
+        /* Scroll Reveal Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 1s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Staggered delays */
+        .reveal-delay-1 {
+            transition-delay: 0.1s;
+        }
+
+        .reveal-delay-2 {
+            transition-delay: 0.2s;
+        }
+
+        .reveal-delay-3 {
+            transition-delay: 0.3s;
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 1s cubic-bezier(0.5, 0, 0, 1) forwards;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header Navigation -->
+    <!-- Header Navigation Moderno -->
+    <header class="header-nav" id="main-header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">LEGADO</span>
+                    <span class="logo-sub">PATRIOTA</span>
+                </div>
+            </a>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars" style="color: var(--azul-patriota);"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#personajes" class="nav-link">Próceres</a></li>
+                <li><a href="#simbolos" class="nav-link">Símbolos</a></li>
+                <li><a href="#frases" class="nav-link">Frases</a></li>
+                <li><a href="#timeline" class="nav-link">Guerras</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <!-- Using original image with improvements until generation is available -->
+        <img src="Fotos/bandera nacional dominicana.jfif" alt="Bandera Dominicana" class="hero-bg">
+        <div class="hero-content">
+            <h1 class="hero-title fade-in-up" data-text="LEGADO PATRIOTA">LEGADO PATRIOTA</h1>
+            <div class="hero-divider fade-in-up reveal-delay-1">
+                <div class="divider-line"></div>
+                <i class="fas fa-star divider-icon"></i>
+                <div class="divider-line"></div>
+            </div>
+            <p class="hero-subtitle fade-in-up reveal-delay-2">Un recorrido histórico por la Independencia Efímera, la
+                gesta
+                independentista de 1844 y las posteriores guerras que consolidaron la soberanía de la República
+                Dominicana. Honramos a los próceres y símbolos que definieron nuestra identidad nacional.</p>
+
+            <div class="hero-buttons fade-in-up reveal-delay-3">
+                <a href="#personajes" class="btn btn-primary">
+                    <i class="fas fa-users"></i> Conoce a los Próceres
+                </a>
+                <a href="#simbolos" class="btn btn-secondary">
+                    <i class="fas fa-flag"></i> Símbolos Patrios
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introducción Section -->
+    <section class="introduccion-section section-padding">
+        <div class="container">
+            <div class="introduccion-content reveal">
+                <div class="intro-header">
+                    <h3>La Lucha por la Soberanía Dominicana</h3>
+                    <p class="intro-description">
+                        La historia de la República Dominicana está marcada por una serie de luchas heroicas por la
+                        independencia y la autodeterminación. Desde los primeros intentos independentistas hasta las
+                        guerras que aseguraron nuestra soberanía, cada capítulo ha forjado la identidad nacional que
+                        nos define hoy.
+                    </p>
+                    <p class="intro-description">
+                        Nuestro pueblo ha demostrado una resistencia inquebrantable frente a la dominación extranjera,
+                        defendiendo con valentía los principios de libertad, dignidad y autodeterminación que
+                        caracterizan
+                        a la nación dominicana.
+                    </p>
+                </div>
+
+                <!-- Estadísticas Históricas -->
+                <div class="intro-stats">
+                    <div class="stat-box reveal reveal-delay-1">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Períodos Clave</div>
+                    </div>
+                    <div class="stat-box reveal reveal-delay-2">
+                        <div class="stat-number">23</div>
+                        <div class="stat-label">Años de Lucha</div>
+                    </div>
+                    <div class="stat-box reveal reveal-delay-3">
+                        <div class="stat-number">1844</div>
+                        <div class="stat-label">Independencia</div>
+                    </div>
+                    <div class="stat-box reveal reveal-delay-1">
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">Legado Eterno</div>
+                    </div>
+                </div>
+
+                <!-- Períodos Históricos Detallados -->
+                <div class="periodos-grid">
+                    <div class="periodo-card reveal reveal-delay-1">
+                        <i class="fas fa-book-open periodo-icon"></i>
+                        <span class="periodo-year">1821</span>
+                        <h4>Independencia Efímera</h4>
+                        <p>
+                            El 1 de diciembre de 1821, José Núñez de Cáceres proclamó la independencia de la parte
+                            española de la isla, denominándola "Estado Independiente del Haití Español". Este breve
+                            período de libertad duró apenas 9 semanas antes de la ocupación haitiana.
+                        </p>
+                        <div class="periodo-details">
+                            <ul>
+                                <li>Liderado por José Núñez de Cáceres</li>
+                                <li>Duración: 9 semanas</li>
+                                <li>Primera declaración de independencia</li>
+                                <li>Terminó con la ocupación haitiana de 1822</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="periodo-card reveal reveal-delay-2">
+                        <i class="fas fa-flag periodo-icon"></i>
+                        <span class="periodo-year">1844</span>
+                        <h4>Independencia Nacional</h4>
+                        <p>
+                            El 27 de febrero de 1844, la República Dominicana proclamó su independencia de Haití.
+                            Liderada por Juan Pablo Duarte y La Trinitaria, esta gesta heroica estableció la nación
+                            soberana que conocemos hoy, con el lema "Dios, Patria y Libertad".
+                        </p>
+                        <div class="periodo-details">
+                            <ul>
+                                <li>Fundación de La Trinitaria (1838)</li>
+                                <li>Trabucazo de Matías Ramón Mella</li>
+                                <li>Puerta del Conde: símbolo de libertad</li>
+                                <li>Primera Constitución dominicana</li>
+                                <li>Creación de símbolos patrios</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="periodo-card reveal reveal-delay-3">
+                        <i class="fas fa-shield-alt periodo-icon"></i>
+                        <span class="periodo-year">1844-1856</span>
+                        <h4>Guerras de Independencia</h4>
+                        <p>
+                            Tras la independencia, la República Dominicana enfrentó múltiples invasiones haitianas
+                            en un período conocido como las Guerras de Independencia. Batallas como El Número,
+                            Tortuguero, Beler, y Santomé consolidaron la soberanía nacional.
+                        </p>
+                        <div class="periodo-details">
+                            <ul>
+                                <li>Batalla del 19 de Marzo (1844)</li>
+                                <li>Batalla del 30 de Marzo (1844)</li>
+                                <li>Batalla de Santiago (1844)</li>
+                                <li>Batalla de Beler (1845)</li>
+                                <li>Batalla de Las Carreras (1849)</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="periodo-card reveal reveal-delay-1">
+                        <i class="fas fa-fist-raised periodo-icon"></i>
+                        <span class="periodo-year">1863-1865</span>
+                        <h4>Guerra de la Restauración</h4>
+                        <p>
+                            Después de la anexión a España en 1861, el pueblo dominicano se levantó en armas el 16 de
+                            agosto de 1863 en Capotillo, iniciando la Guerra de la Restauración que culminó con la
+                            recuperación definitiva de la independencia en 1865.
+                        </p>
+                        <div class="periodo-details">
+                            <ul>
+                                <li>Grito de Capotillo (16 de agosto 1863)</li>
+                                <li>Liderazgo de Gregorio Luperón</li>
+                                <li>Batalla de Monte Cristi</li>
+                                <li>Restauración de la República (1865)</li>
+                                <li>Consolidación de la soberanía</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personajes Section -->
+    <section class="personajes-section section-padding" id="personajes">
+        <div class="container">
+            <div class="section-title">
+                <h2>Los Próceres de la Patria</h2>
+                <p>Hombres de convicción que entregaron sus vidas y talentos a la causa de la libertad dominicana.</p>
+            </div>
+
+            <!-- Centro del Mapa Mental -->
+            <div class="mindmap-center">
+                <div class="mindmap-hub">
+                    <i class="fas fa-users mindmap-hub-icon"></i>
+                    <div class="mindmap-hub-title">Próceres</div>
+                    <div class="mindmap-hub-subtitle">Héroes de la Patria</div>
+                </div>
+            </div>
+
+            <div class="personajes-grid">
+                <!-- Juan Pablo Duarte -->
+                <div class="personaje-card fade-in">
+                    <div class="personaje-img-container">
+                        <img src="Fotos/JP DUARTE.jfif" alt="Juan Pablo Duarte" class="personaje-img">
+                        <div class="personaje-periodo">Padre de la Patria</div>
+                    </div>
+                    <div class="personaje-content">
+                        <h3 class="personaje-nombre">Juan Pablo Duarte</h3>
+                        <p class="personaje-bio">Fundador de la sociedad secreta La Trinitaria y principal ideólogo de
+                            la independencia dominicana. Su visión de una nación libre, soberana e independiente de toda
+                            dominación extranjera se materializó el 27 de febrero de 1844.</p>
+
+                        <div class="personaje-aportes">
+                            <h4>Aportes a la soberanía:</h4>
+                            <ul>
+                                <li>Fundador de La Trinitaria (1838)</li>
+                                <li>Ideólogo del proyecto independentista</li>
+                                <li>Creador del lema "Dios, Patria y Libertad"</li>
+                                <li>Diseñador de la Bandera Nacional</li>
+                            </ul>
+                        </div>
+
+                        <div class="cita-container">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="cita-texto">"¡Vivir sin patria, es lo mismo que vivir sin honor!"</p>
+                            <p class="cita-autor">— Juan Pablo Duarte</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Francisco del Rosario Sánchez -->
+                <div class="personaje-card fade-in">
+                    <div class="personaje-img-container">
+                        <img src="Fotos/franc.jfif" alt="Francisco del Rosario Sánchez" class="personaje-img">
+                        <div class="personaje-periodo">Padre de la Patria</div>
+                    </div>
+                    <div class="personaje-content">
+                        <h3 class="personaje-nombre">Francisco del Rosario Sánchez</h3>
+                        <p class="personaje-bio">Uno de los tres Padres de la Patria, asumió el liderazgo del movimiento
+                            independentista tras el exilio de Duarte. El 27 de febrero de 1844, enarboló la bandera
+                            dominicana en la Puerta del Conde, proclamando la independencia nacional.</p>
+
+                        <div class="personaje-aportes">
+                            <h4>Aportes a la soberanía:</h4>
+                            <ul>
+                                <li>Enarboló la primera bandera dominicana</li>
+                                <li>Lideró la rebelión durante el exilio de Duarte</li>
+                                <li>Redactor del Manifiesto del 16 de enero de 1844</li>
+                                <li>Defendió la soberanía hasta su ejecución</li>
+                            </ul>
+                        </div>
+
+                        <div class="cita-container">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="cita-texto">"Nunca me fue tan necesario como hoy el tener salud, corazón y juicio;
+                                hoy que hombres sin juicio y sin corazón conspiran contra la salud de la Patria."</p>
+                            <p class="cita-autor">— Francisco del Rosario Sánchez</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Matías Ramón Mella -->
+                <div class="personaje-card fade-in">
+                    <div class="personaje-img-container">
+                        <img src="Fotos/ramon.jfif" alt="Matías Ramón Mella" class="personaje-img">
+                        <div class="personaje-periodo">Padre de la Patria</div>
+                    </div>
+                    <div class="personaje-content">
+                        <h3 class="personaje-nombre">Matías Ramón Mella</h3>
+                        <p class="personaje-bio">Militar y político dominicano, conocido por dar el "trabucazo" la noche
+                            del 27 de febrero de 1844, señal que inició la rebelión contra el dominio haitiano. Su
+                            acción decisiva marcó el punto de no retorno en la lucha independentista.</p>
+
+                        <div class="personaje-aportes">
+                            <h4>Aportes a la soberanía:</h4>
+                            <ul>
+                                <li>Acción decisiva con el "trabucazo" independentista</li>
+                                <li>Estratega militar clave para el éxito de la rebelión</li>
+                                <li>Vicepresidente de la República (1856)</li>
+                                <li>Miembro fundador de La Trinitaria</li>
+                            </ul>
+                        </div>
+
+                        <div class="cita-container">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="cita-texto">"¡Qué importa que unos cuantos hombres desaparezcan, si la patria se
+                                salva!"</p>
+                            <p class="cita-autor">— Matías Ramón Mella</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trivia/Curiosidades Section -->
+    <section class="trivia-section section-padding">
+        <div class="container">
+            <div class="section-title">
+                <h2>¿Sabías Que...?</h2>
+                <p>Datos curiosos y fascinantes sobre nuestra historia patriótica que quizás no conocías</p>
+            </div>
+
+            <p class="trivia-intro">
+                Descubre hechos sorprendentes sobre los símbolos, héroes y momentos que definieron nuestra nación.
+                <strong>Haz clic en cada tarjeta</strong> para revelar la respuesta.
+            </p>
+
+            <div class="trivia-grid">
+                <!-- Trivia Card 1 -->
+                <div class="trivia-card reveal reveal-delay-1" onclick="this.classList.toggle('flipped')">
+                    <div class="trivia-card-inner">
+                        <div class="trivia-card-front">
+                            <div class="trivia-number">1</div>
+                            <i class="fas fa-flag trivia-icon"></i>
+                            <h3 class="trivia-question">¿Cuántas veces se ha modificado la bandera dominicana desde su
+                                creación?</h3>
+                            <p class="trivia-hint">💡 Pista: Más de lo que imaginas...</p>
+                            <div class="flip-indicator">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                        <div class="trivia-card-back">
+                            <i class="fas fa-check-circle trivia-icon"></i>
+                            <div class="trivia-answer">
+                                <strong>¡La bandera ha tenido más de 10 versiones!</strong>
+                                Desde su diseño original por Juan Pablo Duarte en 1844, la bandera dominicana ha sufrido
+                                múltiples modificaciones en sus proporciones, tonalidades y detalles del escudo central.
+                                La versión actual fue oficializada en 1913.
+                            </div>
+                            <div class="flip-indicator">
+                                <i class="fas fa-undo"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trivia Card 2 -->
+                <div class="trivia-card reveal reveal-delay-2" onclick="this.classList.toggle('flipped')">
+                    <div class="trivia-card-inner">
+                        <div class="trivia-card-front">
+                            <div class="trivia-number">2</div>
+                            <i class="fas fa-book trivia-icon"></i>
+                            <h3 class="trivia-question">¿Cuál es la única bandera del mundo que tiene una Biblia en su
+                                escudo?</h3>
+                            <p class="trivia-hint">💡 Pista: Está más cerca de lo que crees...</p>
+                            <div class="flip-indicator">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                        <div class="trivia-card-back">
+                            <i class="fas fa-star trivia-icon"></i>
+                            <div class="trivia-answer">
+                                <strong>¡La bandera dominicana!</strong>
+                                Somos el único país en el mundo cuyo escudo nacional incluye una Biblia abierta.
+                                Está abierta en el Evangelio de San Juan 8:32: "Y conoceréis la verdad, y la verdad
+                                os hará libres", simbolizando la fe y la libertad que guían a la nación.
+                            </div>
+                            <div class="flip-indicator">
+                                <i class="fas fa-undo"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trivia Card 3 -->
+                <div class="trivia-card reveal reveal-delay-3" onclick="this.classList.toggle('flipped')">
+                    <div class="trivia-card-inner">
+                        <div class="trivia-card-front">
+                            <div class="trivia-number">3</div>
+                            <i class="fas fa-users trivia-icon"></i>
+                            <h3 class="trivia-question">¿Cuántos miembros tenía originalmente La Trinitaria?</h3>
+                            <p class="trivia-hint">💡 Pista: Un número simbólico...</p>
+                            <div class="flip-indicator">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                        <div class="trivia-card-back">
+                            <i class="fas fa-heart trivia-icon"></i>
+                            <div class="trivia-answer">
+                                <strong>¡Exactamente 9 miembros fundadores!</strong>
+                                Juan Pablo Duarte organizó La Trinitaria con 9 patriotas: él mismo, Juan Isidro Pérez,
+                                Pedro Alejandro Pina, Jacinto de la Concha, Félix María Ruiz, José María Serra,
+                                Benito González, Felipe Alfau y Juan Nepomuceno Ravelo. El número 9 simbolizaba
+                                las 3 personas de la Trinidad multiplicadas por 3.
+                            </div>
+                            <div class="flip-indicator">
+                                <i class="fas fa-undo"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trivia Card 4 -->
+                <div class="trivia-card reveal reveal-delay-1" onclick="this.classList.toggle('flipped')">
+                    <div class="trivia-card-inner">
+                        <div class="trivia-card-front">
+                            <div class="trivia-number">4</div>
+                            <i class="fas fa-calendar trivia-icon"></i>
+                            <h3 class="trivia-question">¿Cuánto tiempo duró la ocupación haitiana antes de la
+                                independencia de 1844?</h3>
+                            <p class="trivia-hint">💡 Pista: Más de dos décadas...</p>
+                            <div class="flip-indicator">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                        <div class="trivia-card-back">
+                            <i class="fas fa-hourglass-half trivia-icon"></i>
+                            <div class="trivia-answer">
+                                <strong>¡22 años de ocupación!</strong>
+                                Desde febrero de 1822 hasta el 27 de febrero de 1844, la parte oriental de la isla
+                                estuvo bajo dominio haitiano. Durante este período, conocido como la "Ocupación
+                                Haitiana",
+                                se gestó el movimiento independentista que culminó con la creación de la República
+                                Dominicana.
+                            </div>
+                            <div class="flip-indicator">
+                                <i class="fas fa-undo"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trivia Card 5 -->
+                <div class="trivia-card reveal reveal-delay-2" onclick="this.classList.toggle('flipped')">
+                    <div class="trivia-card-inner">
+                        <div class="trivia-card-front">
+                            <div class="trivia-number">5</div>
+                            <i class="fas fa-music trivia-icon"></i>
+                            <h3 class="trivia-question">¿En qué año se adoptó oficialmente el Himno Nacional Dominicano?
+                            </h3>
+                            <p class="trivia-hint">💡 Pista: Mucho después de la independencia...</p>
+                            <div class="flip-indicator">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                        <div class="trivia-card-back">
+                            <i class="fas fa-trophy trivia-icon"></i>
+                            <div class="trivia-answer">
+                                <strong>¡En 1934, 90 años después de la independencia!</strong>
+                                Aunque la letra fue escrita por Emilio Prud'Homme en 1883 y la música compuesta por
+                                José Reyes en 1897, el himno no fue oficialmente adoptado hasta 1934 durante el
+                                gobierno de Rafael Trujillo. Antes de eso, se usaban diferentes canciones patrióticas.
+                            </div>
+                            <div class="flip-indicator">
+                                <i class="fas fa-undo"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trivia Card 6 -->
+                <div class="trivia-card reveal reveal-delay-3" onclick="this.classList.toggle('flipped')">
+                    <div class="trivia-card-inner">
+                        <div class="trivia-card-front">
+                            <div class="trivia-number">6</div>
+                            <i class="fas fa-map-marked-alt trivia-icon"></i>
+                            <h3 class="trivia-question">¿Cuántas invasiones haitianas enfrentó la República Dominicana
+                                después de 1844?</h3>
+                            <p class="trivia-hint">💡 Pista: Fueron años de lucha constante...</p>
+                            <div class="flip-indicator">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                        </div>
+                        <div class="trivia-card-back">
+                            <i class="fas fa-shield-alt trivia-icon"></i>
+                            <div class="trivia-answer">
+                                <strong>¡Al menos 5 invasiones mayores!</strong>
+                                Entre 1844 y 1856, Haití intentó reconquistar el territorio dominicano en múltiples
+                                ocasiones. Las más importantes fueron: Batalla del 19 de Marzo (1844), Batalla del 30 de
+                                Marzo (1844), Batalla de Beler (1845), Batalla de Las Carreras (1849), y la campaña de
+                                1855-1856. Todas fueron rechazadas heroicamente.
+                            </div>
+                            <div class="flip-indicator">
+                                <i class="fas fa-undo"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frases Destacadas Section -->
+    <section class="frases-section section-padding" id="frases">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frases que Inspiran</h2>
+                <p>Palabras memorables de nuestros próceres que reflejan su amor por la patria y compromiso con la
+                    libertad.</p>
+            </div>
+
+            <div class="frases-window reveal">
+                <div class="frases-slider" id="phrasesSlider">
+                    <div class="frase-card">
+                        <i class="fas fa-quote-left frase-icon"></i>
+                        <div class="frase-content">
+                            <p class="frase-texto">"¡Vivir sin patria, es lo mismo que vivir sin honor!"</p>
+                            <p class="frase-autor">— Juan Pablo Duarte</p>
+                        </div>
+                    </div>
+
+                    <div class="frase-card">
+                        <i class="fas fa-quote-left frase-icon"></i>
+                        <div class="frase-content">
+                            <p class="frase-texto">"Nunca me fue tan necesario como hoy el tener salud, corazón y
+                                juicio; hoy que hombres sin juicio y sin corazón conspiran contra la salud de la
+                                Patria."</p>
+                            <p class="frase-autor">— Francisco del Rosario Sánchez</p>
+                        </div>
+                    </div>
+
+                    <div class="frase-card">
+                        <i class="fas fa-quote-left frase-icon"></i>
+                        <div class="frase-content">
+                            <p class="frase-texto">"La libertad no se implora de rodillas, se exige de pie."</p>
+                            <p class="frase-autor">— Gregorio Luperón</p>
+                        </div>
+                    </div>
+
+                    <div class="frase-card">
+                        <i class="fas fa-quote-left frase-icon"></i>
+                        <div class="frase-content">
+                            <p class="frase-texto">"¡Aún hay patria! Trabajemos para nosotros..."</p>
+                            <p class="frase-autor">— Matías Ramón Mella</p>
+                        </div>
+                    </div>
+
+                    <div class="frase-card">
+                        <i class="fas fa-quote-left frase-icon"></i>
+                        <div class="frase-content">
+                            <p class="frase-texto">"No hay mañana sin hoy, y no hay futuro sin historia."</p>
+                            <p class="frase-autor">— Juan Bosch</p>
+                        </div>
+                    </div>
+
+                    <div class="frase-card">
+                        <i class="fas fa-quote-left frase-icon"></i>
+                        <div class="frase-content">
+                            <p class="frase-texto">"No se puede vencer a quien nunca se rinde."</p>
+                            <p class="frase-autor">— Minerva Mirabal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Símbolos Patrios Section -->
+    <section class="simbolos-section section-padding" id="simbolos">
+        <div class="container">
+            <div class="section-title">
+                <h2>Símbolos de la Nacionalidad</h2>
+                <p>Emblemas que representan la identidad, historia y valores de la República Dominicana.</p>
+            </div>
+
+            <div class="simbolos-grid">
+                <!-- Bandera -->
+                <div class="simbolo-card fade-in">
+                    <div class="simbolo-header">
+                        <h3 class="simbolo-title">La Bandera Nacional</h3>
+                        <p class="simbolo-subtitle">Símbolo de Libertad y Soberanía</p>
+                    </div>
+                    <div class="simbolo-body">
+                        <div class="simbolo-img-container">
+                            <img src="Fotos/bandera nacional dominicana.jfif" alt="Bandera Dominicana"
+                                class="simbolo-img">
+                        </div>
+                        <div class="simbolo-descripcion">
+                            <h4>Historia y Significado</h4>
+                            <p>Concebida por Juan Pablo Duarte y confeccionada por Concepción Bona y María Trinidad
+                                Sánchez. Fue enarbolada por primera vez el 27 de febrero de 1844.</p>
+                            <ul>
+                                <li><strong>Azul Ultramar:</strong> Representa el cielo que cubre la Patria y que Dios
+                                    protege la nación dominicana.</li>
+                                <li><strong>Rojo Bermellón:</strong> Simboliza la sangre derramada por los patriotas en
+                                    las batallas para conseguir la independencia.</li>
+                                <li><strong>Blanco:</strong> Representa la paz y unión entre todos los dominicanos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Escudo -->
+                <div class="simbolo-card fade-in">
+                    <div class="simbolo-header">
+                        <h3 class="simbolo-title">El Escudo Nacional</h3>
+                        <p class="simbolo-subtitle">Dios, Patria y Libertad</p>
+                    </div>
+                    <div class="simbolo-body">
+                        <div class="simbolo-img-container">
+                            <img src="Fotos/escudo nacional.jfif" alt="Escudo Nacional Dominicano" class="simbolo-img">
+                        </div>
+                        <div class="simbolo-descripcion">
+                            <h4>Elementos Emblemáticos</h4>
+                            <p>Único en el mundo con la Biblia abierta en el centro, específicamente en el Evangelio de
+                                San Juan 8:32: "Y conoceréis la verdad, y la verdad os hará libres".</p>
+                            <ul>
+                                <li><strong>Ramas de Laurel:</strong> A la izquierda, representan la inmortalidad.</li>
+                                <li><strong>Ramas de Palma:</strong> A la derecha, simbolizan la libertad.</li>
+                                <li><strong>Cinta Azul:</strong> En la parte superior con el lema nacional.</li>
+                                <li><strong>Cinta Roja:</strong> En la parte inferior con el nombre "República
+                                    Dominicana".</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Himno -->
+                <a href="himno.html" class="simbolo-card fade-in"
+                    style="text-decoration: none; color: inherit; cursor: pointer;">
+                    <div class="simbolo-header">
+                        <h3 class="simbolo-title">El Himno Nacional</h3>
+                        <p class="simbolo-subtitle">Canto a la Patria <i class="fas fa-external-link-alt"
+                                style="margin-left: 5px; font-size: 0.8em;"></i></p>
+                    </div>
+                    <div class="simbolo-body">
+                        <div class="simbolo-img-container">
+                            <img src="Fotos/himno.jpg" alt="Himno Nacional Dominicano" class="simbolo-img"
+                                style="object-position: top;">
+                        </div>
+                        <div class="simbolo-descripcion">
+                            <h4>Himno a la libertad</h4>
+                            <p>Composición musical patriótica que consagra los hechos históricos de la independencia y
+                                restaura la soberanía nacional. <strong>(Haz clic para ver la letra completa y
+                                    escuchar)</strong></p>
+                            <ul>
+                                <li><strong>Letra:</strong> Escrita por el ilustre maestro y abogado Emilio Prud'Homme
+                                    en 1883.</li>
+                                <li><strong>Música:</strong> Compuesta por el maestro José Reyes en 1883.</li>
+                                <li><strong>Oficialización:</strong> Fue declarado Himno Nacional oficial de la
+                                    República Dominicana en 1934.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Línea de Tiempo Horizontal Mejorada -->
+    <section class="timeline-section section-padding" id="timeline">
+        <div class="container-fluid" style="padding: 0;">
+            <div class="section-title">
+                <h2>Guerras por la Soberanía</h2>
+                <p>Las batallas y conflictos que forjaron nuestra identidad y defendieron nuestra independencia</p>
+            </div>
+
+            <div class="timeline-wrapper reveal">
+                <div class="timeline-container-flex">
+
+                    <div class="timeline-main-line"></div>
+
+                    <!-- Item 1: Independencia Efímera -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-insight"><i class="fas fa-lightbulb"></i> Inspirada en las ideas de Simón
+                            Bolívar para unirnos a la Gran Colombia.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1821</span>
+                            <h3 class="timeline-title-new">Independencia Efímera</h3>
+                            <p class="timeline-desc-new">José Núñez de Cáceres proclama el Estado Independiente del
+                                Haití Español, primer intento de soberanía que duró solo dos meses.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: Ocupación Haitiana -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-insight"><i class="fas fa-info-circle"></i> Provocó el cierre de la
+                            Universidad Santo Tomás de Aquino, la más antigua del Nuevo Mundo.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1822-1844</span>
+                            <h3 class="timeline-title-new">Ocupación Haitiana</h3>
+                            <p class="timeline-desc-new">Jean-Pierre Boyer ocupa la parte oriental de la isla,
+                                unificándola bajo el gobierno haitiano durante 22 años de dominio extranjero.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Independencia Nacional -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-insight"><i class="fas fa-flag"></i> Se usó por primera vez la palabra
+                            "Dios, Patria y Libertad" como lema nacional.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1844</span>
+                            <h3 class="timeline-title-new">Independencia Nacional</h3>
+                            <p class="timeline-desc-new">El trabucazo de Mella en la Puerta de la Misericordia y el
+                                izamiento de la bandera por Sánchez marcan el nacimiento de la República.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4: Batalla del 19 de Marzo -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-insight"><i class="fas fa-shield-alt"></i> Conocida como la "Batalla de
+                            Azua", fue la primera gran prueba de fuego del ejército dominicano.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">19 Marzo 1844</span>
+                            <h3 class="timeline-title-new">Batalla de Azua</h3>
+                            <p class="timeline-desc-new">Primera gran batalla por la defensa de la independencia. El
+                                ejército dominicano, liderado por Pedro Santana, derrota a las tropas haitianas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5: Batalla del 30 de Marzo -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">5</div>
+                        <div class="timeline-insight"><i class="fas fa-fist-raised"></i> Los dominicanos usaron la
+                            táctica de guerrilla y el terreno a su favor para vencer un ejército superior.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">30 Marzo 1844</span>
+                            <h3 class="timeline-title-new">Batalla de Santiago</h3>
+                            <p class="timeline-desc-new">Segunda batalla decisiva. El general José María Imbert y los
+                                patriotas del Cibao consolidan la independencia en el norte.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6: Anexión a España -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">6</div>
+                        <div class="timeline-insight"><i class="fas fa-exclamation-triangle"></i> Único caso en América
+                            de una recolonización voluntaria por parte de sus propios gobernantes.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1861</span>
+                            <h3 class="timeline-title-new">Anexión a España</h3>
+                            <p class="timeline-desc-new">Pedro Santana anexa la República a España, perdiendo la
+                                soberanía nacional y convirtiendo al país nuevamente en provincia española.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 7: Guerra de la Restauración -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">7</div>
+                        <div class="timeline-insight"><i class="fas fa-users"></i> Unió a campesinos, intelectuales y
+                            militares en una guerra popular de guerrillas.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1863-1865</span>
+                            <h3 class="timeline-title-new">Guerra Restauradora</h3>
+                            <p class="timeline-desc-new">Iniciada con el Grito de Capotillo. Una guerra popular y
+                                nacionalista que derrotó al ejército español y restauró la República.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 8: 1ra Ocupación USA -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">8</div>
+                        <div class="timeline-insight"><i class="fas fa-university"></i> Durante este periodo se creó la
+                            Guardia Nacional y se modernizó el sistema de carreteras.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1916-1924</span>
+                            <h3 class="timeline-title-new">1ra Ocupación USA</h3>
+                            <p class="timeline-desc-new">Intervención militar estadounidense. Surgimiento de los
+                                "Gavilleros" y resistencia nacionalista que culminó con el Plan Hughes-Peynado.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 9: Revolución de Abril -->
+                    <div class="timeline-item-new">
+                        <div class="timeline-marker">9</div>
+                        <div class="timeline-insight"><i class="fas fa-bullhorn"></i> Enfrentó a "Constitucionalistas"
+                            (pro-Bosch) contra "Leales" militares, llevando a la 2da intervención de EE.UU.</div>
+                        <div class="timeline-card-content">
+                            <span class="timeline-year-badge">1965</span>
+                            <h3 class="timeline-title-new">Revolución de Abril</h3>
+                            <p class="timeline-desc-new">Guerra patria por el retorno a la constitucionalidad de 1963.
+                                El pueblo enfrentó valientemente la segunda intervención norteamericana.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería Section -->
+    <section class="galeria-section section-padding" id="galeria">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galería Histórica</h2>
+                <p>Imágenes que capturan momentos y lugares emblemáticos de la historia dominicana</p>
+            </div>
+
+            <div class="galeria-grid reveal">
+                <!-- Monumento (Featured) -->
+                <a href="pages/monumento.html" class="galeria-item fade-in"
+                    style="display: block; text-decoration: none;">
+                    <img src="Fotos/monumento a los heroes.jpg" alt="Monumento a los Héroes" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <div class="galeria-text">Monumento a los Héroes</div>
+                        <div class="galeria-subtext">Restauración de la República</div>
+                    </div>
+                    <div class="galeria-icon"><i class="fas fa-monument"></i></div>
+                </a>
+
+                <!-- Bandera -->
+                <a href="pages/bandera.html" class="galeria-item fade-in"
+                    style="display: block; text-decoration: none;">
+                    <img src="Fotos/bandera nacional dominicana.jfif" alt="Bandera Dominicana" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <div class="galeria-text">Bandera Nacional</div>
+                        <div class="galeria-subtext">Símbolo Patrio</div>
+                    </div>
+                    <div class="galeria-icon"><i class="fas fa-flag"></i></div>
+                </a>
+
+                <!-- Alcazar -->
+                <a href="pages/alcazar.html" class="galeria-item fade-in"
+                    style="display: block; text-decoration: none;">
+                    <img src="Fotos/alcanzar de colon.jpg" alt="Alcázar de Colón" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <div class="galeria-text">Alcázar de Colón</div>
+                        <div class="galeria-subtext">Época Colonial</div>
+                    </div>
+                    <div class="galeria-icon"><i class="fas fa-chess-rook"></i></div>
+                </a>
+
+                <!-- Puerta del Conde -->
+                <a href="pages/puerta_conde.html" class="galeria-item fade-in"
+                    style="display: block; text-decoration: none;">
+                    <img src="Fotos/puerta del conde.jpg" alt="Puerta del Conde" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <div class="galeria-text">Puerta del Conde</div>
+                        <div class="galeria-subtext">Cuna de la Independencia</div>
+                    </div>
+                    <div class="galeria-icon"><i class="fas fa-archway"></i></div>
+                </a>
+
+                <!-- Altar de la Patria -->
+                <a href="pages/altar_patria.html" class="galeria-item fade-in"
+                    style="display: block; text-decoration: none;">
+                    <img src="Fotos/altar de la patria.jpg" alt="Altar de la Patria" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <div class="galeria-text">Altar de la Patria</div>
+                        <div class="galeria-subtext">Mausoleo de los Padres</div>
+                    </div>
+                    <div class="galeria-icon"><i class="fas fa-praying-hands"></i></div>
+                </a>
+
+                <!-- Casas Reales -->
+                <a href="pages/casas_reales.html" class="galeria-item fade-in"
+                    style="display: block; text-decoration: none;">
+                    <img src="Fotos/Museo de las Casas Reales.jpg" alt="Museo de las Casas Reales" class="galeria-img">
+                    <div class="galeria-overlay">
+                        <div class="galeria-text">Casas Reales</div>
+                        <div class="galeria-subtext">Patrimonio Cultural</div>
+                    </div>
+                    <div class="galeria-icon"><i class="fas fa-landmark"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h2 class="footer-logo">
+                    <i class="fas fa-flag"></i>
+                    Forjadores de la Libertad
+                </h2>
+                <div class="footer-divider"></div>
+                <p class="footer-text">Página educativa dedicada a honrar la memoria de los próceres de la independencia
+                    dominicana y a preservar el conocimiento sobre los símbolos y luchas que definieron nuestra
+                    identidad nacional.</p>
+
+                <div class="footer-links">
+                    <a href="#inicio" class="footer-link">Inicio</a>
+                    <a href="#personajes" class="footer-link">Próceres</a>
+                    <a href="#simbolos" class="footer-link">Símbolos</a>
+                    <a href="#frases" class="footer-link">Frases</a>
+                    <a href="#timeline" class="footer-link">Guerras</a>
+                    <a href="#galeria" class="footer-link">Galería</a>
+                </div>
+
+                <div class="copyright">
+                    <p>© 2023 Forjadores de la Libertad. Todos los derechos reservados.</p>
+                    <p>Honramos la memoria de quienes lucharon por nuestra soberanía.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    // Close mobile menu
+                    if (window.innerWidth <= 768) {
+                        document.querySelector('.nav-menu').classList.remove('active');
+                    }
+                }
+            });
+        });
+
+        // Header Scroll Effect (Glassmorphism)
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Scroll Reveal Animation (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal, .periodo-card, .personaje-card, .frase-card, .simbolo-card, .timeline-item-new, .galeria-item');
+
+        const revealOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealOnScroll = new IntersectionObserver(function (entries, revealOnScroll) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) {
+                    return;
+                } else {
+                    entry.target.classList.add('active');
+                    revealOnScroll.unobserve(entry.target);
+                }
+            });
+        }, revealOptions);
+
+        revealElements.forEach(el => {
+            el.classList.add('reveal'); // Ensure class is present
+            revealOnScroll.observe(el);
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                navMenu.classList.toggle('active');
+            });
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (!navMenu.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
+                navMenu.classList.remove('active');
+            }
+        });
+
+        // Adjust menu on resize
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                navMenu.classList.remove('active');
+                navMenu.style.display = 'flex';
+            } else {
+                navMenu.style.display = 'none'; // Revert to CSS handling or keep custom
+                // Better to let CSS handle display via media query, removing inline style if any
+                navMenu.style.removeProperty('display');
+            }
+        });
+
+        // Scroll-triggered animations for personaje cards
+        const observerOptions = {
+            threshold: 0.2,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('active');
+                    }, index * 150); // Stagger the animations
+                }
+            });
+        }, observerOptions);
+
+        // Observe all personaje cards and fade-in elements
+        document.querySelectorAll('.personaje-card, .fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Phrases Carousel Logic
+        const slider = document.getElementById('phrasesSlider');
+        const cards = document.querySelectorAll('.frases-slider .frase-card');
+        const dotsContainer = document.getElementById('sliderDots');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+
+        let currentIndex = 0;
+        let startX = 0;
+        let isDragging = false;
+
+        // Create dots
+        cards.forEach((_, idx) => {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if (idx === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(idx));
+            dotsContainer.appendChild(dot);
+        });
+
+        const dots = document.querySelectorAll('.dot');
+
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+            cards.forEach(card => card.classList.remove('active'));
+            cards[currentIndex].classList.add('active');
+
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[currentIndex].classList.add('active');
+        }
+
+        function goToSlide(index) {
+            currentIndex = index;
+            updateSlider();
+            resetTimer();
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % cards.length;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+            updateSlider();
+        }
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            resetTimer();
+        });
+
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            resetTimer();
+        });
+
+        // Auto slide
+        let slideTimer = setInterval(nextSlide, 5000);
+
+        function resetTimer() {
+            clearInterval(slideTimer);
+            slideTimer = setInterval(nextSlide, 5000);
+        }
+
+        // Touch support
+        slider.addEventListener('touchstart', (e) => {
+            startX = e.touches[0].clientX;
+            isDragging = true;
+        });
+
+        slider.addEventListener('touchmove', (e) => {
+            if (!isDragging) return;
+            const currentX = e.touches[0].clientX;
+            const diff = startX - currentX;
+            if (Math.abs(diff) > 50) {
+                if (diff > 0) nextSlide();
+                else prevSlide();
+                isDragging = false;
+                resetTimer();
+            }
+        });
+
+        slider.addEventListener('touchend', () => isDragging = false);
+
+        // Initialize first slide
+        updateSlider();
+    </script>
+</body>
+
+</html>

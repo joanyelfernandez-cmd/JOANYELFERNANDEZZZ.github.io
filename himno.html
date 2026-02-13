@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Himno Nacional Dominicano | Forjadores de la Libertad</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Raleway:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            /* Colores patrios dominicanos mejorados - Paleta Premium */
+            --azul-patriota: #002D62;
+            --azul-brillante: #0044cc;
+            --rojo-patriota: #CE1126;
+            --rojo-vibrante: #ff1a1a;
+            --blanco-patriota: #FFFFFF;
+            --blanco-humo: #F8F9FA;
+            --dorado-patriota: #D4AF37;
+            --gris-texto: #2C3E50;
+            --glass-bg: rgba(255, 255, 255, 0.95);
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            background-color: var(--blanco-humo);
+            color: var(--gris-texto);
+            line-height: 1.6;
+        }
+
+        /* Header Navigation (Simplified for this page) */
+        .header-nav {
+            background-color: var(--azul-patriota);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .back-btn {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .back-btn:hover {
+            color: var(--dorado-patriota);
+        }
+
+        /* Hero details */
+        .himno-hero {
+            position: relative;
+            height: 60vh;
+            min-height: 400px;
+            background: linear-gradient(rgba(0, 45, 98, 0.7), rgba(206, 17, 38, 0.7)), url('Fotos/himno.jpg');
+            background-size: cover;
+            background-position: center top;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Audio Player Section */
+        .audio-section {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin: -50px auto 50px;
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            border-top: 5px solid var(--dorado-patriota);
+        }
+
+        .audio-title {
+            color: var(--azul-patriota);
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 20px;
+        }
+
+        audio {
+            width: 100%;
+            height: 40px;
+            margin-top: 10px;
+        }
+
+        /* Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto 60px;
+            padding: 0 20px;
+        }
+
+        .info-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            border-bottom: 4px solid var(--rojo-patriota);
+        }
+
+        .info-icon {
+            font-size: 2rem;
+            color: var(--azul-patriota);
+            margin-bottom: 15px;
+        }
+
+        .info-card h3 {
+            margin-bottom: 10px;
+            color: var(--azul-patriota);
+        }
+
+        /* Lyrics Section */
+        .lyrics-section {
+            max-width: 900px;
+            margin: 0 auto 80px;
+            padding: 0 20px;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--azul-patriota);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--rojo-patriota);
+        }
+
+        .lyrics-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .stanza {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.03);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stanza:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border-color: rgba(0, 45, 98, 0.1);
+        }
+
+        .stanza-number {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: rgba(0, 0, 0, 0.03);
+            font-weight: 700;
+        }
+
+        .stanza p {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.1rem;
+            color: var(--gris-texto);
+            margin-bottom: 8px;
+        }
+
+        .stanza p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--azul-patriota);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+
+        .footer p {
+            opacity: 0.8;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .himno-hero {
+                height: 50vh;
+            }
+
+            .hero-content h1 {
+                font-size: 2.5rem;
+            }
+
+            .lyrics-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header-nav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-landmark"></i> Forjadores
+            </a>
+            <a href="index.html#simbolos" class="back-btn">
+                <i class="fas fa-arrow-left"></i> Volver a Símbolos
+            </a>
+        </div>
+    </header>
+
+    <section class="himno-hero">
+        <div class="hero-content">
+            <h1>Himno Nacional Dominicano</h1>
+            <p>"Quisqueyanos valientes, alcemos nuestro canto con viva emoción"</p>
+        </div>
+    </section>
+
+    <!-- Audio Player -->
+    <section class="audio-section">
+        <h3 class="audio-title"><i class="fas fa-music"></i> Escuchar Himno</h3>
+        <p style="margin-bottom: 15px; font-size: 0.9rem; color: #666;">Interpretación oficial coral mixta</p>
+        <!-- Placeholder audio source - User can update this -->
+        <audio controls>
+            <source src="Audio/himno_nacional.mp3" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+        </audio>
+    </section>
+
+    <!-- Info Authors -->
+    <div class="info-grid">
+        <div class="info-card">
+            <i class="fas fa-pen-nib info-icon"></i>
+            <h3>Letra</h3>
+            <p><strong>Emilio Prud'Homme</strong></p>
+            <p class="description">Abogado y educador. Escribió las letras en 1883, que fueron corregidas en 1897.</p>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-music info-icon"></i>
+            <h3>Música</h3>
+            <p><strong>José Reyes</strong></p>
+            <p class="description">Músico y compositor. Compuso la partitura en 1883 para acompañar los versos
+                patrióticos.</p>
+        </div>
+        <div class="info-card">
+            <i class="fas fa-calendar-check info-icon"></i>
+            <h3>Oficialización</h3>
+            <p><strong>Ley No. 700</strong></p>
+            <p class="description">Promulgada el 30 de mayo de 1934, que declara oficial el Himno de Reyes y Prud'Homme.
+            </p>
+        </div>
+    </div>
+
+    <!-- Lyrics -->
+    <section class="lyrics-section">
+        <div class="section-header">
+            <h2>Letras Completas</h2>
+            <p>Las 12 estrofas del canto a la patria</p>
+        </div>
+
+        <div class="lyrics-container">
+            <!-- Estrofa I -->
+            <div class="stanza">
+                <span class="stanza-number">I</span>
+                <p>Quisqueyanos valientes, alcemos</p>
+                <p>Nuestro canto con viva emoción,</p>
+                <p>Y del mundo a la faz ostentemos</p>
+                <p>Nuestro invicto, glorioso pendón.</p>
+            </div>
+
+            <!-- Estrofa II -->
+            <div class="stanza">
+                <span class="stanza-number">II</span>
+                <p>¡Salve! el pueblo que, intrépido y fuerte,</p>
+                <p>A la guerra a morir se lanzó,</p>
+                <p>Cuando en bélico reto de muerte</p>
+                <p>Sus cadenas de esclavo rompió.</p>
+            </div>
+
+            <!-- Estrofa III -->
+            <div class="stanza">
+                <span class="stanza-number">III</span>
+                <p>Ningún pueblo ser libre merece</p>
+                <p>Si es esclavo indolente y servil;</p>
+                <p>Si en su pecho la llama no crece</p>
+                <p>Que templó el heroísmo viril,</p>
+            </div>
+
+            <!-- Estrofa IV -->
+            <div class="stanza">
+                <span class="stanza-number">IV</span>
+                <p>Más Quisqueya la indómita y brava</p>
+                <p>Siempre altiva la frente alzará;</p>
+                <p>Que si fuere mil veces esclava</p>
+                <p>Otras tantas ser libre sabrá.</p>
+            </div>
+
+            <!-- Estrofa V -->
+            <div class="stanza">
+                <span class="stanza-number">V</span>
+                <p>Que si dolo y ardid la expusieron</p>
+                <p>De un intruso señor al desdén,</p>
+                <p>¡Las Carreras! ¡Beller!, campos fueron</p>
+                <p>Que cubiertos de gloria se ven.</p>
+            </div>
+
+            <!-- Estrofa VI -->
+            <div class="stanza">
+                <span class="stanza-number">VI</span>
+                <p>Que en la cima de heroico baluarte</p>
+                <p>De los libres el verbo encarnó,</p>
+                <p>Donde el genio de Sánchez y Duarte</p>
+                <p>A ser libre o morir enseñó.</p>
+            </div>
+
+            <!-- Estrofa VII -->
+            <div class="stanza">
+                <span class="stanza-number">VII</span>
+                <p>Y si pudo inconsulto caudillo</p>
+                <p>De esas glorias el brillo empañar,</p>
+                <p>De la guerra se vio en Capotillo</p>
+                <p>La bandera de fuego ondear.</p>
+            </div>
+
+            <!-- Estrofa VIII -->
+            <div class="stanza">
+                <span class="stanza-number">VIII</span>
+                <p>Y el incendio que atónito deja</p>
+                <p>De Castilla al soberbio león,</p>
+                <p>De las playas gloriosas se aleja</p>
+                <p>Donde flota el cruzado pendón.</p>
+            </div>
+
+            <!-- Estrofa IX -->
+            <div class="stanza">
+                <span class="stanza-number">IX</span>
+                <p>Compatriotas, mostremos erguida</p>
+                <p>Nuestra frente, orgullosos de hoy más;</p>
+                <p>Que Quisqueya será destruida</p>
+                <p>Pero sierva de nuevo, ¡jamás!</p>
+            </div>
+
+            <!-- Estrofa X -->
+            <div class="stanza">
+                <span class="stanza-number">X</span>
+                <p>Que es santuario de amor cada pecho</p>
+                <p>Do la patria se siente vivir;</p>
+                <p>Y es su escudo invencible: el derecho;</p>
+                <p>Y es su lema: ser libre o morir.</p>
+            </div>
+
+            <!-- Estrofa XI -->
+            <div class="stanza">
+                <span class="stanza-number">XI</span>
+                <p>¡Libertad! que aún se yergue serena</p>
+                <p>La Victoria en su carro triunfal,</p>
+                <p>Y el clarín de la guerra resuena</p>
+                <p>Pregonando su gloria inmortal.</p>
+            </div>
+
+            <!-- Estrofa XII -->
+            <div class="stanza">
+                <span class="stanza-number">XII</span>
+                <p>¡Libertad! Que los ecos se agiten</p>
+                <p>Mientras llenos de noble ansiedad</p>
+                <p>Nuestros campos de gloria repiten</p>
+                <p>¡LIBERTAD! ¡LIBERTAD! ¡LIBERTAD!</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Forjadores de la Libertad. Todos los derechos reservados.</p>
+        <p style="margin-top: 5px; font-size: 0.8rem;">Dios, Patria y Libertad</p>
+    </footer>
+
+</body>
+
+</html>
